@@ -1,0 +1,7 @@
+KPI,Value,Definition
+"MAU (latest month, 2026-06)",2460.0,Distinct users with >=1 successful txn in the calendar month
+Total successful value (KES),143868617.0,Sum of amount_kes where status = success
+30-day retention,68.5,% of users (60+ days observed) with a successful txn on days 30-59 after signup
+"ARPU (latest month, KES)",45.19,Fee revenue in month / MAU in month
+"Monthly churn (latest month, %)",23.4,Users active in t-1 and not in t / users active in t-1
+Week-1 activation (%),65.7,% of users with a successful txn within 7 days of signup

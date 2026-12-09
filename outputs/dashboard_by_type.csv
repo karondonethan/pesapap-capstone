@@ -1,0 +1,539 @@
+month,channel,txn_type,txns,value_kes,fee_kes
+2025-01-01,Agent Network,airtime,7,1096.0,0.0
+2025-01-01,Agent Network,bill_payment,4,11280.0,45.0
+2025-01-01,Agent Network,cash_out,5,20375.0,212.0
+2025-01-01,Agent Network,merchant_pay,3,1310.0,6.0
+2025-01-01,Agent Network,p2p_transfer,11,13616.0,109.0
+2025-01-01,Organic,airtime,7,1885.0,0.0
+2025-01-01,Organic,bill_payment,7,19800.0,79.0
+2025-01-01,Organic,cash_out,5,16055.0,176.0
+2025-01-01,Organic,merchant_pay,13,25043.0,125.0
+2025-01-01,Organic,p2p_transfer,15,32424.0,261.0
+2025-01-01,Paid Social,airtime,2,486.0,0.0
+2025-01-01,Paid Social,bill_payment,5,29656.0,118.0
+2025-01-01,Paid Social,cash_out,8,38148.0,419.0
+2025-01-01,Paid Social,merchant_pay,6,7618.0,38.0
+2025-01-01,Paid Social,p2p_transfer,5,9956.0,80.0
+2025-01-01,Paid Social,savings_deposit,1,314.0,0.0
+2025-01-01,Referral,airtime,10,2826.0,0.0
+2025-01-01,Referral,bill_payment,2,12126.0,49.0
+2025-01-01,Referral,cash_out,6,13927.0,152.0
+2025-01-01,Referral,merchant_pay,11,6535.0,33.0
+2025-01-01,Referral,p2p_transfer,8,14197.0,112.0
+2025-01-01,Referral,savings_deposit,1,253.0,0.0
+2025-01-01,SMS Campaign,airtime,2,132.0,0.0
+2025-01-01,SMS Campaign,bill_payment,2,22932.0,91.0
+2025-01-01,SMS Campaign,cash_out,8,24221.0,267.0
+2025-01-01,SMS Campaign,merchant_pay,4,2698.0,14.0
+2025-01-01,SMS Campaign,p2p_transfer,5,10376.0,83.0
+2025-01-01,SMS Campaign,savings_deposit,3,1958.0,0.0
+2025-02-01,Agent Network,airtime,16,1551.0,0.0
+2025-02-01,Agent Network,bill_payment,8,21501.0,85.0
+2025-02-01,Agent Network,cash_out,19,78969.0,870.0
+2025-02-01,Agent Network,merchant_pay,26,33864.0,169.0
+2025-02-01,Agent Network,p2p_transfer,39,83662.0,673.0
+2025-02-01,Agent Network,savings_deposit,6,2278.0,0.0
+2025-02-01,Organic,airtime,19,3150.0,0.0
+2025-02-01,Organic,bill_payment,14,28278.0,112.0
+2025-02-01,Organic,cash_out,27,144830.0,1583.0
+2025-02-01,Organic,merchant_pay,23,48822.0,246.0
+2025-02-01,Organic,p2p_transfer,42,75380.0,601.0
+2025-02-01,Organic,savings_deposit,6,6232.0,0.0
+2025-02-01,Paid Social,airtime,20,3404.0,0.0
+2025-02-01,Paid Social,bill_payment,12,31427.0,124.0
+2025-02-01,Paid Social,cash_out,28,93933.0,1034.0
+2025-02-01,Paid Social,merchant_pay,23,31052.0,157.0
+2025-02-01,Paid Social,p2p_transfer,39,96560.0,768.0
+2025-02-01,Paid Social,savings_deposit,5,3496.0,0.0
+2025-02-01,Referral,airtime,23,2878.0,0.0
+2025-02-01,Referral,bill_payment,8,37531.0,151.0
+2025-02-01,Referral,cash_out,18,61801.0,680.0
+2025-02-01,Referral,merchant_pay,26,36174.0,200.0
+2025-02-01,Referral,p2p_transfer,26,71078.0,561.0
+2025-02-01,Referral,savings_deposit,4,2790.0,0.0
+2025-02-01,SMS Campaign,airtime,27,6206.0,0.0
+2025-02-01,SMS Campaign,bill_payment,9,22301.0,88.0
+2025-02-01,SMS Campaign,cash_out,16,59612.0,656.0
+2025-02-01,SMS Campaign,merchant_pay,27,32470.0,158.0
+2025-02-01,SMS Campaign,p2p_transfer,38,92276.0,738.0
+2025-02-01,SMS Campaign,savings_deposit,5,5434.0,0.0
+2025-03-01,Agent Network,airtime,30,5740.0,0.0
+2025-03-01,Agent Network,bill_payment,26,88338.0,353.0
+2025-03-01,Agent Network,cash_out,37,194497.0,2132.0
+2025-03-01,Agent Network,merchant_pay,44,46570.0,244.0
+2025-03-01,Agent Network,p2p_transfer,68,129768.0,1035.0
+2025-03-01,Agent Network,savings_deposit,14,11543.0,0.0
+2025-03-01,Organic,airtime,44,6926.0,0.0
+2025-03-01,Organic,bill_payment,30,113128.0,452.0
+2025-03-01,Organic,cash_out,55,244005.0,2657.0
+2025-03-01,Organic,merchant_pay,62,69756.0,364.0
+2025-03-01,Organic,p2p_transfer,88,196138.0,1543.0
+2025-03-01,Organic,savings_deposit,15,14929.0,0.0
+2025-03-01,Paid Social,airtime,34,5686.0,0.0
+2025-03-01,Paid Social,bill_payment,13,33846.0,135.0
+2025-03-01,Paid Social,cash_out,46,244991.0,2692.0
+2025-03-01,Paid Social,merchant_pay,52,75185.0,431.0
+2025-03-01,Paid Social,p2p_transfer,57,102185.0,817.0
+2025-03-01,Paid Social,savings_deposit,11,6443.0,0.0
+2025-03-01,Referral,airtime,33,4615.0,0.0
+2025-03-01,Referral,bill_payment,23,83485.0,334.0
+2025-03-01,Referral,cash_out,32,125802.0,1379.0
+2025-03-01,Referral,merchant_pay,45,65791.0,330.0
+2025-03-01,Referral,p2p_transfer,68,184582.0,1480.0
+2025-03-01,Referral,savings_deposit,7,3461.0,0.0
+2025-03-01,SMS Campaign,airtime,40,7267.0,0.0
+2025-03-01,SMS Campaign,bill_payment,19,50236.0,201.0
+2025-03-01,SMS Campaign,cash_out,39,191867.0,2094.0
+2025-03-01,SMS Campaign,merchant_pay,35,37484.0,183.0
+2025-03-01,SMS Campaign,p2p_transfer,48,123835.0,990.0
+2025-03-01,SMS Campaign,savings_deposit,9,7879.0,0.0
+2025-04-01,Agent Network,airtime,39,5392.0,0.0
+2025-04-01,Agent Network,bill_payment,33,121764.0,487.0
+2025-04-01,Agent Network,cash_out,40,132657.0,1437.0
+2025-04-01,Agent Network,merchant_pay,55,66979.0,382.0
+2025-04-01,Agent Network,p2p_transfer,69,174016.0,1401.0
+2025-04-01,Agent Network,savings_deposit,13,11996.0,0.0
+2025-04-01,Organic,airtime,60,8448.0,0.0
+2025-04-01,Organic,bill_payment,36,95318.0,379.0
+2025-04-01,Organic,cash_out,81,348012.0,3775.0
+2025-04-01,Organic,merchant_pay,79,98977.0,495.0
+2025-04-01,Organic,p2p_transfer,160,332982.0,2661.0
+2025-04-01,Organic,savings_deposit,20,22089.0,0.0
+2025-04-01,Paid Social,airtime,49,6701.0,0.0
+2025-04-01,Paid Social,bill_payment,41,211053.0,844.0
+2025-04-01,Paid Social,cash_out,54,219118.0,2379.0
+2025-04-01,Paid Social,merchant_pay,55,64238.0,355.0
+2025-04-01,Paid Social,p2p_transfer,96,228264.0,1824.0
+2025-04-01,Paid Social,savings_deposit,12,8465.0,0.0
+2025-04-01,Referral,airtime,55,7987.0,0.0
+2025-04-01,Referral,bill_payment,30,127372.0,508.0
+2025-04-01,Referral,cash_out,49,227880.0,2491.0
+2025-04-01,Referral,merchant_pay,58,60667.0,320.0
+2025-04-01,Referral,p2p_transfer,89,180944.0,1444.0
+2025-04-01,Referral,savings_deposit,12,7043.0,0.0
+2025-04-01,SMS Campaign,airtime,52,6342.0,0.0
+2025-04-01,SMS Campaign,bill_payment,32,112144.0,447.0
+2025-04-01,SMS Campaign,cash_out,44,151067.0,1644.0
+2025-04-01,SMS Campaign,merchant_pay,59,71945.0,360.0
+2025-04-01,SMS Campaign,p2p_transfer,77,165414.0,1336.0
+2025-04-01,SMS Campaign,savings_deposit,13,11232.0,0.0
+2025-05-01,Agent Network,airtime,65,10988.0,0.0
+2025-05-01,Agent Network,bill_payment,50,158424.0,630.0
+2025-05-01,Agent Network,cash_out,74,323641.0,3534.0
+2025-05-01,Agent Network,merchant_pay,89,91709.0,495.0
+2025-05-01,Agent Network,p2p_transfer,121,276862.0,2227.0
+2025-05-01,Agent Network,savings_deposit,23,23592.0,0.0
+2025-05-01,Organic,airtime,97,15347.0,0.0
+2025-05-01,Organic,bill_payment,44,162081.0,649.0
+2025-05-01,Organic,cash_out,97,584842.0,6353.0
+2025-05-01,Organic,merchant_pay,106,123774.0,642.0
+2025-05-01,Organic,p2p_transfer,146,279081.0,2218.0
+2025-05-01,Organic,savings_deposit,20,13896.0,0.0
+2025-05-01,Paid Social,airtime,64,8214.0,0.0
+2025-05-01,Paid Social,bill_payment,33,84189.0,336.0
+2025-05-01,Paid Social,cash_out,75,355234.0,3860.0
+2025-05-01,Paid Social,merchant_pay,97,110995.0,554.0
+2025-05-01,Paid Social,p2p_transfer,100,210861.0,1679.0
+2025-05-01,Paid Social,savings_deposit,21,14584.0,0.0
+2025-05-01,Referral,airtime,71,11411.0,0.0
+2025-05-01,Referral,bill_payment,39,113253.0,456.0
+2025-05-01,Referral,cash_out,80,333224.0,3649.0
+2025-05-01,Referral,merchant_pay,89,107199.0,505.0
+2025-05-01,Referral,p2p_transfer,112,260830.0,2091.0
+2025-05-01,Referral,savings_deposit,17,10185.0,0.0
+2025-05-01,SMS Campaign,airtime,58,10617.0,0.0
+2025-05-01,SMS Campaign,bill_payment,31,146983.0,587.0
+2025-05-01,SMS Campaign,cash_out,57,290165.0,3172.0
+2025-05-01,SMS Campaign,merchant_pay,61,84593.0,462.0
+2025-05-01,SMS Campaign,p2p_transfer,112,269486.0,2170.0
+2025-05-01,SMS Campaign,savings_deposit,18,10152.0,0.0
+2025-06-01,Agent Network,airtime,84,11545.0,0.0
+2025-06-01,Agent Network,bill_payment,56,222467.0,887.0
+2025-06-01,Agent Network,cash_out,86,374446.0,4112.0
+2025-06-01,Agent Network,merchant_pay,108,149152.0,867.0
+2025-06-01,Agent Network,p2p_transfer,160,355508.0,2816.0
+2025-06-01,Agent Network,savings_deposit,26,19878.0,0.0
+2025-06-01,Organic,airtime,104,15391.0,0.0
+2025-06-01,Organic,bill_payment,64,208668.0,833.0
+2025-06-01,Organic,cash_out,110,442300.0,4855.0
+2025-06-01,Organic,merchant_pay,130,146699.0,737.0
+2025-06-01,Organic,p2p_transfer,181,454760.0,3708.0
+2025-06-01,Organic,savings_deposit,34,28002.0,0.0
+2025-06-01,Paid Social,airtime,65,10842.0,0.0
+2025-06-01,Paid Social,bill_payment,49,174853.0,698.0
+2025-06-01,Paid Social,cash_out,83,433033.0,4695.0
+2025-06-01,Paid Social,merchant_pay,77,117635.0,673.0
+2025-06-01,Paid Social,p2p_transfer,130,313191.0,2548.0
+2025-06-01,Paid Social,savings_deposit,19,11720.0,0.0
+2025-06-01,Referral,airtime,84,12276.0,0.0
+2025-06-01,Referral,bill_payment,41,151173.0,607.0
+2025-06-01,Referral,cash_out,87,363023.0,3985.0
+2025-06-01,Referral,merchant_pay,90,132308.0,706.0
+2025-06-01,Referral,p2p_transfer,165,415763.0,3322.0
+2025-06-01,Referral,savings_deposit,23,14256.0,0.0
+2025-06-01,SMS Campaign,airtime,69,8463.0,0.0
+2025-06-01,SMS Campaign,bill_payment,37,172163.0,685.0
+2025-06-01,SMS Campaign,cash_out,79,404199.0,4432.0
+2025-06-01,SMS Campaign,merchant_pay,91,114212.0,695.0
+2025-06-01,SMS Campaign,p2p_transfer,129,300756.0,2401.0
+2025-06-01,SMS Campaign,savings_deposit,29,21124.0,0.0
+2025-07-01,Agent Network,airtime,137,17851.0,0.0
+2025-07-01,Agent Network,bill_payment,78,297410.0,1191.0
+2025-07-01,Agent Network,cash_out,116,487443.0,5337.0
+2025-07-01,Agent Network,merchant_pay,150,176087.0,886.0
+2025-07-01,Agent Network,p2p_transfer,217,484729.0,3854.0
+2025-07-01,Agent Network,savings_deposit,33,17070.0,0.0
+2025-07-01,Organic,airtime,144,18919.0,0.0
+2025-07-01,Organic,bill_payment,71,252168.0,1010.0
+2025-07-01,Organic,cash_out,125,589336.0,6437.0
+2025-07-01,Organic,merchant_pay,140,162278.0,862.0
+2025-07-01,Organic,p2p_transfer,220,465480.0,3699.0
+2025-07-01,Organic,savings_deposit,35,22376.0,0.0
+2025-07-01,Paid Social,airtime,77,10705.0,0.0
+2025-07-01,Paid Social,bill_payment,57,196217.0,785.0
+2025-07-01,Paid Social,cash_out,69,313757.0,3381.0
+2025-07-01,Paid Social,merchant_pay,84,105025.0,538.0
+2025-07-01,Paid Social,p2p_transfer,130,268510.0,2128.0
+2025-07-01,Paid Social,savings_deposit,18,13454.0,0.0
+2025-07-01,Referral,airtime,105,12865.0,0.0
+2025-07-01,Referral,bill_payment,54,255810.0,1028.0
+2025-07-01,Referral,cash_out,103,448927.0,4930.0
+2025-07-01,Referral,merchant_pay,135,137480.0,694.0
+2025-07-01,Referral,p2p_transfer,190,364785.0,2905.0
+2025-07-01,Referral,savings_deposit,19,13014.0,0.0
+2025-07-01,SMS Campaign,airtime,86,9983.0,0.0
+2025-07-01,SMS Campaign,bill_payment,57,270961.0,1080.0
+2025-07-01,SMS Campaign,cash_out,86,389653.0,4288.0
+2025-07-01,SMS Campaign,merchant_pay,111,115887.0,595.0
+2025-07-01,SMS Campaign,p2p_transfer,150,337562.0,2694.0
+2025-07-01,SMS Campaign,savings_deposit,19,19368.0,0.0
+2025-08-01,Agent Network,airtime,149,22218.0,0.0
+2025-08-01,Agent Network,bill_payment,75,270292.0,1087.0
+2025-08-01,Agent Network,cash_out,149,598094.0,6451.0
+2025-08-01,Agent Network,merchant_pay,161,177180.0,947.0
+2025-08-01,Agent Network,p2p_transfer,247,571151.0,4441.0
+2025-08-01,Agent Network,savings_deposit,33,25220.0,0.0
+2025-08-01,Organic,airtime,132,19524.0,0.0
+2025-08-01,Organic,bill_payment,70,333688.0,1330.0
+2025-08-01,Organic,cash_out,147,641342.0,6949.0
+2025-08-01,Organic,merchant_pay,152,198457.0,1113.0
+2025-08-01,Organic,p2p_transfer,232,480138.0,3851.0
+2025-08-01,Organic,savings_deposit,44,46483.0,0.0
+2025-08-01,Paid Social,airtime,99,16151.0,0.0
+2025-08-01,Paid Social,bill_payment,61,270835.0,1085.0
+2025-08-01,Paid Social,cash_out,96,395968.0,4345.0
+2025-08-01,Paid Social,merchant_pay,103,130778.0,673.0
+2025-08-01,Paid Social,p2p_transfer,144,368414.0,2982.0
+2025-08-01,Paid Social,savings_deposit,24,12737.0,0.0
+2025-08-01,Referral,airtime,129,21381.0,0.0
+2025-08-01,Referral,bill_payment,62,193529.0,777.0
+2025-08-01,Referral,cash_out,118,529539.0,5724.0
+2025-08-01,Referral,merchant_pay,140,186015.0,957.0
+2025-08-01,Referral,p2p_transfer,210,424740.0,3360.0
+2025-08-01,Referral,savings_deposit,37,23744.0,0.0
+2025-08-01,SMS Campaign,airtime,97,14392.0,0.0
+2025-08-01,SMS Campaign,bill_payment,57,214688.0,859.0
+2025-08-01,SMS Campaign,cash_out,113,555953.0,6082.0
+2025-08-01,SMS Campaign,merchant_pay,110,141680.0,718.0
+2025-08-01,SMS Campaign,p2p_transfer,158,359615.0,2928.0
+2025-08-01,SMS Campaign,savings_deposit,27,18318.0,0.0
+2025-09-01,Agent Network,airtime,154,19638.0,0.0
+2025-09-01,Agent Network,bill_payment,91,297140.0,1187.0
+2025-09-01,Agent Network,cash_out,155,646537.0,7092.0
+2025-09-01,Agent Network,merchant_pay,175,195192.0,983.0
+2025-09-01,Agent Network,p2p_transfer,283,577991.0,4614.0
+2025-09-01,Agent Network,savings_deposit,42,30612.0,0.0
+2025-09-01,Organic,airtime,152,23389.0,0.0
+2025-09-01,Organic,bill_payment,85,365764.0,1467.0
+2025-09-01,Organic,cash_out,173,831985.0,9062.0
+2025-09-01,Organic,merchant_pay,190,234430.0,1223.0
+2025-09-01,Organic,p2p_transfer,294,597563.0,4769.0
+2025-09-01,Organic,savings_deposit,39,36779.0,0.0
+2025-09-01,Paid Social,airtime,101,15869.0,0.0
+2025-09-01,Paid Social,bill_payment,55,219237.0,875.0
+2025-09-01,Paid Social,cash_out,105,472264.0,5191.0
+2025-09-01,Paid Social,merchant_pay,111,160078.0,896.0
+2025-09-01,Paid Social,p2p_transfer,170,431860.0,3467.0
+2025-09-01,Paid Social,savings_deposit,27,18472.0,0.0
+2025-09-01,Referral,airtime,116,17902.0,0.0
+2025-09-01,Referral,bill_payment,77,283014.0,1134.0
+2025-09-01,Referral,cash_out,138,612543.0,6693.0
+2025-09-01,Referral,merchant_pay,128,140752.0,712.0
+2025-09-01,Referral,p2p_transfer,217,542948.0,4418.0
+2025-09-01,Referral,savings_deposit,43,28875.0,0.0
+2025-09-01,SMS Campaign,airtime,98,13300.0,0.0
+2025-09-01,SMS Campaign,bill_payment,41,205030.0,824.0
+2025-09-01,SMS Campaign,cash_out,105,440241.0,4770.0
+2025-09-01,SMS Campaign,merchant_pay,122,150586.0,817.0
+2025-09-01,SMS Campaign,p2p_transfer,145,408327.0,3240.0
+2025-09-01,SMS Campaign,savings_deposit,19,12023.0,0.0
+2025-10-01,Agent Network,airtime,155,24791.0,0.0
+2025-10-01,Agent Network,bill_payment,95,359141.0,1438.0
+2025-10-01,Agent Network,cash_out,180,802070.0,8803.0
+2025-10-01,Agent Network,merchant_pay,195,228402.0,1131.0
+2025-10-01,Agent Network,p2p_transfer,263,601735.0,4808.0
+2025-10-01,Agent Network,savings_deposit,56,37811.0,0.0
+2025-10-01,Organic,airtime,179,26627.0,0.0
+2025-10-01,Organic,bill_payment,103,422047.0,1686.0
+2025-10-01,Organic,cash_out,189,761812.0,8201.0
+2025-10-01,Organic,merchant_pay,219,247381.0,1236.0
+2025-10-01,Organic,p2p_transfer,337,755004.0,6102.0
+2025-10-01,Organic,savings_deposit,51,35705.0,0.0
+2025-10-01,Paid Social,airtime,108,15489.0,0.0
+2025-10-01,Paid Social,bill_payment,57,264531.0,1060.0
+2025-10-01,Paid Social,cash_out,98,433409.0,4518.0
+2025-10-01,Paid Social,merchant_pay,119,184848.0,1138.0
+2025-10-01,Paid Social,p2p_transfer,166,392357.0,3147.0
+2025-10-01,Paid Social,savings_deposit,26,24645.0,0.0
+2025-10-01,Referral,airtime,140,18872.0,0.0
+2025-10-01,Referral,bill_payment,88,372199.0,1488.0
+2025-10-01,Referral,cash_out,156,690422.0,7563.0
+2025-10-01,Referral,merchant_pay,159,186032.0,979.0
+2025-10-01,Referral,p2p_transfer,271,609233.0,4868.0
+2025-10-01,Referral,savings_deposit,42,33491.0,0.0
+2025-10-01,SMS Campaign,airtime,120,20863.0,0.0
+2025-10-01,SMS Campaign,bill_payment,62,235197.0,937.0
+2025-10-01,SMS Campaign,cash_out,112,515868.0,5612.0
+2025-10-01,SMS Campaign,merchant_pay,135,192957.0,1014.0
+2025-10-01,SMS Campaign,p2p_transfer,189,459731.0,3670.0
+2025-10-01,SMS Campaign,savings_deposit,30,30688.0,0.0
+2025-11-01,Agent Network,airtime,168,21483.0,0.0
+2025-11-01,Agent Network,bill_payment,93,324845.0,1302.0
+2025-11-01,Agent Network,cash_out,198,920061.0,10080.0
+2025-11-01,Agent Network,merchant_pay,238,268499.0,1404.0
+2025-11-01,Agent Network,p2p_transfer,362,837658.0,6740.0
+2025-11-01,Agent Network,savings_deposit,44,40213.0,0.0
+2025-11-01,Organic,airtime,189,29886.0,0.0
+2025-11-01,Organic,bill_payment,105,348852.0,1396.0
+2025-11-01,Organic,cash_out,207,949824.0,10357.0
+2025-11-01,Organic,merchant_pay,232,304166.0,1570.0
+2025-11-01,Organic,p2p_transfer,353,760076.0,6065.0
+2025-11-01,Organic,savings_deposit,58,45747.0,0.0
+2025-11-01,Paid Social,airtime,106,14558.0,0.0
+2025-11-01,Paid Social,bill_payment,52,234264.0,936.0
+2025-11-01,Paid Social,cash_out,123,620696.0,6784.0
+2025-11-01,Paid Social,merchant_pay,141,177916.0,943.0
+2025-11-01,Paid Social,p2p_transfer,188,377976.0,3027.0
+2025-11-01,Paid Social,savings_deposit,31,17452.0,0.0
+2025-11-01,Referral,airtime,161,25494.0,0.0
+2025-11-01,Referral,bill_payment,89,399363.0,1595.0
+2025-11-01,Referral,cash_out,190,941328.0,10305.0
+2025-11-01,Referral,merchant_pay,206,301715.0,1636.0
+2025-11-01,Referral,p2p_transfer,319,719619.0,5760.0
+2025-11-01,Referral,savings_deposit,52,42821.0,0.0
+2025-11-01,SMS Campaign,airtime,107,15806.0,0.0
+2025-11-01,SMS Campaign,bill_payment,57,197776.0,791.0
+2025-11-01,SMS Campaign,cash_out,137,596205.0,6525.0
+2025-11-01,SMS Campaign,merchant_pay,154,160849.0,876.0
+2025-11-01,SMS Campaign,p2p_transfer,216,475729.0,3802.0
+2025-11-01,SMS Campaign,savings_deposit,29,26787.0,0.0
+2025-12-01,Agent Network,airtime,193,31611.0,0.0
+2025-12-01,Agent Network,bill_payment,101,355135.0,1420.0
+2025-12-01,Agent Network,cash_out,232,1015144.0,11082.0
+2025-12-01,Agent Network,merchant_pay,249,274430.0,1419.0
+2025-12-01,Agent Network,p2p_transfer,398,957890.0,7647.0
+2025-12-01,Agent Network,savings_deposit,62,45046.0,0.0
+2025-12-01,Organic,airtime,208,29797.0,0.0
+2025-12-01,Organic,bill_payment,122,373952.0,1495.0
+2025-12-01,Organic,cash_out,229,1070107.0,11756.0
+2025-12-01,Organic,merchant_pay,252,280528.0,1443.0
+2025-12-01,Organic,p2p_transfer,417,907581.0,7256.0
+2025-12-01,Organic,savings_deposit,53,43075.0,0.0
+2025-12-01,Paid Social,airtime,123,21077.0,0.0
+2025-12-01,Paid Social,bill_payment,54,187059.0,751.0
+2025-12-01,Paid Social,cash_out,135,608473.0,6666.0
+2025-12-01,Paid Social,merchant_pay,135,179914.0,981.0
+2025-12-01,Paid Social,p2p_transfer,206,404807.0,3237.0
+2025-12-01,Paid Social,savings_deposit,38,27570.0,0.0
+2025-12-01,Referral,airtime,179,25938.0,0.0
+2025-12-01,Referral,bill_payment,97,352765.0,1412.0
+2025-12-01,Referral,cash_out,190,820044.0,8858.0
+2025-12-01,Referral,merchant_pay,210,285226.0,1521.0
+2025-12-01,Referral,p2p_transfer,304,673184.0,5344.0
+2025-12-01,Referral,savings_deposit,45,36154.0,0.0
+2025-12-01,SMS Campaign,airtime,128,18381.0,0.0
+2025-12-01,SMS Campaign,bill_payment,50,170905.0,682.0
+2025-12-01,SMS Campaign,cash_out,164,645538.0,7032.0
+2025-12-01,SMS Campaign,merchant_pay,144,193170.0,957.0
+2025-12-01,SMS Campaign,p2p_transfer,233,513274.0,4106.0
+2025-12-01,SMS Campaign,savings_deposit,31,24300.0,0.0
+2026-01-01,Agent Network,airtime,206,30469.0,0.0
+2026-01-01,Agent Network,bill_payment,136,430247.0,1720.0
+2026-01-01,Agent Network,cash_out,219,916167.0,10032.0
+2026-01-01,Agent Network,merchant_pay,263,344045.0,1729.0
+2026-01-01,Agent Network,p2p_transfer,390,889624.0,7118.0
+2026-01-01,Agent Network,savings_deposit,63,53848.0,0.0
+2026-01-01,Organic,airtime,198,32279.0,0.0
+2026-01-01,Organic,bill_payment,123,509142.0,2037.0
+2026-01-01,Organic,cash_out,236,913895.0,10012.0
+2026-01-01,Organic,merchant_pay,253,286199.0,1497.0
+2026-01-01,Organic,p2p_transfer,364,731123.0,5822.0
+2026-01-01,Organic,savings_deposit,61,44422.0,0.0
+2026-01-01,Paid Social,airtime,93,13374.0,0.0
+2026-01-01,Paid Social,bill_payment,74,284560.0,1141.0
+2026-01-01,Paid Social,cash_out,114,565141.0,6142.0
+2026-01-01,Paid Social,merchant_pay,145,162277.0,801.0
+2026-01-01,Paid Social,p2p_transfer,221,479045.0,3832.0
+2026-01-01,Paid Social,savings_deposit,27,19580.0,0.0
+2026-01-01,Referral,airtime,199,32755.0,0.0
+2026-01-01,Referral,bill_payment,137,522377.0,2086.0
+2026-01-01,Referral,cash_out,189,770491.0,8436.0
+2026-01-01,Referral,merchant_pay,215,263333.0,1374.0
+2026-01-01,Referral,p2p_transfer,324,788000.0,6376.0
+2026-01-01,Referral,savings_deposit,50,32820.0,0.0
+2026-01-01,SMS Campaign,airtime,132,23326.0,0.0
+2026-01-01,SMS Campaign,bill_payment,82,283921.0,1130.0
+2026-01-01,SMS Campaign,cash_out,137,593687.0,6445.0
+2026-01-01,SMS Campaign,merchant_pay,162,210125.0,1081.0
+2026-01-01,SMS Campaign,p2p_transfer,254,530923.0,4191.0
+2026-01-01,SMS Campaign,savings_deposit,40,26384.0,0.0
+2026-02-01,Agent Network,airtime,222,33646.0,0.0
+2026-02-01,Agent Network,bill_payment,127,433538.0,1736.0
+2026-02-01,Agent Network,cash_out,215,924522.0,10124.0
+2026-02-01,Agent Network,merchant_pay,259,314296.0,1664.0
+2026-02-01,Agent Network,p2p_transfer,352,730570.0,5786.0
+2026-02-01,Agent Network,savings_deposit,72,45469.0,0.0
+2026-02-01,Organic,airtime,192,25407.0,0.0
+2026-02-01,Organic,bill_payment,110,375083.0,1503.0
+2026-02-01,Organic,cash_out,197,860752.0,9395.0
+2026-02-01,Organic,merchant_pay,230,284315.0,1565.0
+2026-02-01,Organic,p2p_transfer,370,873076.0,6953.0
+2026-02-01,Organic,savings_deposit,67,38552.0,0.0
+2026-02-01,Paid Social,airtime,121,16326.0,0.0
+2026-02-01,Paid Social,bill_payment,57,194354.0,780.0
+2026-02-01,Paid Social,cash_out,122,531038.0,5831.0
+2026-02-01,Paid Social,merchant_pay,124,177713.0,994.0
+2026-02-01,Paid Social,p2p_transfer,205,433324.0,3462.0
+2026-02-01,Paid Social,savings_deposit,35,19748.0,0.0
+2026-02-01,Referral,airtime,193,27156.0,0.0
+2026-02-01,Referral,bill_payment,107,417905.0,1670.0
+2026-02-01,Referral,cash_out,216,907455.0,9937.0
+2026-02-01,Referral,merchant_pay,201,256753.0,1309.0
+2026-02-01,Referral,p2p_transfer,350,764517.0,6132.0
+2026-02-01,Referral,savings_deposit,66,41837.0,0.0
+2026-02-01,SMS Campaign,airtime,124,19889.0,0.0
+2026-02-01,SMS Campaign,bill_payment,84,315795.0,1264.0
+2026-02-01,SMS Campaign,cash_out,145,584075.0,6383.0
+2026-02-01,SMS Campaign,merchant_pay,142,189841.0,1074.0
+2026-02-01,SMS Campaign,p2p_transfer,218,452632.0,3629.0
+2026-02-01,SMS Campaign,savings_deposit,45,30463.0,0.0
+2026-03-01,Agent Network,airtime,252,38642.0,0.0
+2026-03-01,Agent Network,bill_payment,160,541094.0,2160.0
+2026-03-01,Agent Network,cash_out,281,1212008.0,13299.0
+2026-03-01,Agent Network,merchant_pay,330,413996.0,2138.0
+2026-03-01,Agent Network,p2p_transfer,466,1093357.0,8730.0
+2026-03-01,Agent Network,savings_deposit,72,54376.0,0.0
+2026-03-01,Organic,airtime,222,34182.0,0.0
+2026-03-01,Organic,bill_payment,119,554446.0,2218.0
+2026-03-01,Organic,cash_out,264,1153434.0,12597.0
+2026-03-01,Organic,merchant_pay,292,400157.0,2085.0
+2026-03-01,Organic,p2p_transfer,424,1001083.0,8039.0
+2026-03-01,Organic,savings_deposit,58,33356.0,0.0
+2026-03-01,Paid Social,airtime,104,15331.0,0.0
+2026-03-01,Paid Social,bill_payment,68,223697.0,892.0
+2026-03-01,Paid Social,cash_out,133,627121.0,6825.0
+2026-03-01,Paid Social,merchant_pay,153,175582.0,913.0
+2026-03-01,Paid Social,p2p_transfer,223,470811.0,3732.0
+2026-03-01,Paid Social,savings_deposit,35,23007.0,0.0
+2026-03-01,Referral,airtime,218,28814.0,0.0
+2026-03-01,Referral,bill_payment,132,420273.0,1689.0
+2026-03-01,Referral,cash_out,222,929585.0,10151.0
+2026-03-01,Referral,merchant_pay,292,368181.0,2018.0
+2026-03-01,Referral,p2p_transfer,406,882576.0,7105.0
+2026-03-01,Referral,savings_deposit,60,38113.0,0.0
+2026-03-01,SMS Campaign,airtime,129,17694.0,0.0
+2026-03-01,SMS Campaign,bill_payment,83,312379.0,1248.0
+2026-03-01,SMS Campaign,cash_out,180,725647.0,7945.0
+2026-03-01,SMS Campaign,merchant_pay,179,238508.0,1280.0
+2026-03-01,SMS Campaign,p2p_transfer,287,638233.0,5072.0
+2026-03-01,SMS Campaign,savings_deposit,44,48717.0,0.0
+2026-04-01,Agent Network,airtime,263,35435.0,0.0
+2026-04-01,Agent Network,bill_payment,146,475592.0,1897.0
+2026-04-01,Agent Network,cash_out,277,1320837.0,14472.0
+2026-04-01,Agent Network,merchant_pay,302,356330.0,1892.0
+2026-04-01,Agent Network,p2p_transfer,472,1008848.0,8092.0
+2026-04-01,Agent Network,savings_deposit,66,42095.0,0.0
+2026-04-01,Organic,airtime,245,32730.0,0.0
+2026-04-01,Organic,bill_payment,139,528588.0,2113.0
+2026-04-01,Organic,cash_out,264,1193503.0,13056.0
+2026-04-01,Organic,merchant_pay,285,357852.0,1897.0
+2026-04-01,Organic,p2p_transfer,445,996674.0,8014.0
+2026-04-01,Organic,savings_deposit,68,49815.0,0.0
+2026-04-01,Paid Social,airtime,124,21592.0,0.0
+2026-04-01,Paid Social,bill_payment,77,283568.0,1133.0
+2026-04-01,Paid Social,cash_out,137,644308.0,6941.0
+2026-04-01,Paid Social,merchant_pay,141,190890.0,1003.0
+2026-04-01,Paid Social,p2p_transfer,238,557633.0,4436.0
+2026-04-01,Paid Social,savings_deposit,49,30047.0,0.0
+2026-04-01,Referral,airtime,219,32759.0,0.0
+2026-04-01,Referral,bill_payment,146,565229.0,2263.0
+2026-04-01,Referral,cash_out,279,1300344.0,14193.0
+2026-04-01,Referral,merchant_pay,298,390713.0,1965.0
+2026-04-01,Referral,p2p_transfer,458,965760.0,7748.0
+2026-04-01,Referral,savings_deposit,71,52756.0,0.0
+2026-04-01,SMS Campaign,airtime,169,26625.0,0.0
+2026-04-01,SMS Campaign,bill_payment,87,307013.0,1230.0
+2026-04-01,SMS Campaign,cash_out,169,657853.0,7230.0
+2026-04-01,SMS Campaign,merchant_pay,193,277298.0,1507.0
+2026-04-01,SMS Campaign,p2p_transfer,276,606705.0,4856.0
+2026-04-01,SMS Campaign,savings_deposit,33,24609.0,0.0
+2026-05-01,Agent Network,airtime,247,32732.0,0.0
+2026-05-01,Agent Network,bill_payment,137,509659.0,2043.0
+2026-05-01,Agent Network,cash_out,280,1238882.0,13599.0
+2026-05-01,Agent Network,merchant_pay,322,387198.0,2071.0
+2026-05-01,Agent Network,p2p_transfer,441,1029550.0,8235.0
+2026-05-01,Agent Network,savings_deposit,70,54115.0,0.0
+2026-05-01,Organic,airtime,244,37341.0,0.0
+2026-05-01,Organic,bill_payment,174,687067.0,2744.0
+2026-05-01,Organic,cash_out,286,1404697.0,15345.0
+2026-05-01,Organic,merchant_pay,293,332298.0,1700.0
+2026-05-01,Organic,p2p_transfer,481,1072912.0,8531.0
+2026-05-01,Organic,savings_deposit,78,49256.0,0.0
+2026-05-01,Paid Social,airtime,146,22836.0,0.0
+2026-05-01,Paid Social,bill_payment,76,296031.0,1188.0
+2026-05-01,Paid Social,cash_out,165,670741.0,7322.0
+2026-05-01,Paid Social,merchant_pay,147,176779.0,947.0
+2026-05-01,Paid Social,p2p_transfer,237,539695.0,4299.0
+2026-05-01,Paid Social,savings_deposit,39,25100.0,0.0
+2026-05-01,Referral,airtime,270,39515.0,0.0
+2026-05-01,Referral,bill_payment,142,586425.0,2346.0
+2026-05-01,Referral,cash_out,285,1214285.0,13241.0
+2026-05-01,Referral,merchant_pay,303,374815.0,1896.0
+2026-05-01,Referral,p2p_transfer,483,1079128.0,8637.0
+2026-05-01,Referral,savings_deposit,72,48206.0,0.0
+2026-05-01,SMS Campaign,airtime,158,23493.0,0.0
+2026-05-01,SMS Campaign,bill_payment,101,391426.0,1564.0
+2026-05-01,SMS Campaign,cash_out,173,821503.0,8945.0
+2026-05-01,SMS Campaign,merchant_pay,195,250301.0,1399.0
+2026-05-01,SMS Campaign,p2p_transfer,309,660233.0,5273.0
+2026-05-01,SMS Campaign,savings_deposit,44,31194.0,0.0
+2026-06-01,Agent Network,airtime,237,39903.0,0.0
+2026-06-01,Agent Network,bill_payment,136,473227.0,1898.0
+2026-06-01,Agent Network,cash_out,277,1252047.0,13681.0
+2026-06-01,Agent Network,merchant_pay,347,458573.0,2471.0
+2026-06-01,Agent Network,p2p_transfer,449,966759.0,7762.0
+2026-06-01,Agent Network,savings_deposit,68,52148.0,0.0
+2026-06-01,Organic,airtime,235,34297.0,0.0
+2026-06-01,Organic,bill_payment,148,500948.0,2000.0
+2026-06-01,Organic,cash_out,300,1362206.0,14900.0
+2026-06-01,Organic,merchant_pay,312,412641.0,2155.0
+2026-06-01,Organic,p2p_transfer,481,1130928.0,9009.0
+2026-06-01,Organic,savings_deposit,65,38890.0,0.0
+2026-06-01,Paid Social,airtime,133,17761.0,0.0
+2026-06-01,Paid Social,bill_payment,86,323802.0,1292.0
+2026-06-01,Paid Social,cash_out,164,782936.0,8499.0
+2026-06-01,Paid Social,merchant_pay,167,204925.0,1101.0
+2026-06-01,Paid Social,p2p_transfer,242,488343.0,3886.0
+2026-06-01,Paid Social,savings_deposit,53,39895.0,0.0
+2026-06-01,Referral,airtime,221,31870.0,0.0
+2026-06-01,Referral,bill_payment,143,528202.0,2112.0
+2026-06-01,Referral,cash_out,281,1317405.0,14461.0
+2026-06-01,Referral,merchant_pay,287,375796.0,1969.0
+2026-06-01,Referral,p2p_transfer,424,940166.0,7513.0
+2026-06-01,Referral,savings_deposit,71,48037.0,0.0
+2026-06-01,SMS Campaign,airtime,173,27371.0,0.0
+2026-06-01,SMS Campaign,bill_payment,93,334285.0,1336.0
+2026-06-01,SMS Campaign,cash_out,182,862472.0,9437.0
+2026-06-01,SMS Campaign,merchant_pay,196,237591.0,1216.0
+2026-06-01,SMS Campaign,p2p_transfer,277,560585.0,4480.0
+2026-06-01,SMS Campaign,savings_deposit,66,45471.0,0.0

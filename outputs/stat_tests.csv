@@ -1,0 +1,4 @@
+test,statistic,group1_pct,group2_pct,diff_pp,ci95_pp,p_value,cohens_h
+Two-proportion z-test: Referral vs Paid Social,11.44,79.81481481481481,57.92227204783259,21.9,18.3 to 25.5,0.0,0.48
+Chi-square: retention across 5 channels,175.2,,,,,7.943044579048071e-37,
+Chi-square: week-1 activation vs retention,511.6,77.65151515151516,50.81266039349872,,,2.899447365985838e-113,
